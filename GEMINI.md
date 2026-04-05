@@ -19,7 +19,6 @@
   who has an expert level travelling background but it
   should be written so that all ranges of expertise
   (beginner to expert) can understand the blog.
-- Follow the rules in @./voice-guide.md
 
 # Agent Instructions
 
