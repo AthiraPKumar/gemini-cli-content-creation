@@ -1,4 +1,5 @@
 🏖️ Project: Berlin Summer — Köpenick Trip 2025
+    This Project is based on My Kopenick Trip which i took along with my friends on 2025 Summer
     A multimodal content experiment using the Gemini CLI, FFmpeg, and Nanobanana.
 
 📖 Overview
